@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>BUMU Farmers Cooperative (Bunya) | Savings & Agricultural Loans in Mayuge</title>
-    <meta name="description" content="Bunya Farmers Multipurpose Cooperative Society Limited (BUMU) in Mayuge District, Uganda. Access affordable savings, seasonal agricultural loans, certified NPK fertilizer, and farm inputs.">
-    <meta name="keywords" content="BUMU Farmers Cooperative, Bunya Farmers Multipurpose Cooperative Society, SACCO Mayuge, agricultural loans Uganda, cocoa farmers Mayuge, farm inputs Bunya, savings cooperative Eastern Uganda">
+    <title>BUMU Farmers Cooperative (Bunya) | Empowering Farmers in Mayuge</title>
+    <meta name="description" content="Bunya Farmers Multipurpose Cooperative Society Limited (BUMU) in Mayuge District, Uganda. Empowering local farmers from planting to harvest with affordable agricultural loans, savings, and certified farm inputs.">
+    <meta name="keywords" content="BUMU Farmers Cooperative, Bunya Farmers Multipurpose Cooperative Society, SACCO in Mayuge, agricultural loans Uganda, cocoa loans Mayuge, farm inputs Bunya, savings cooperative Eastern Uganda">
     
     <!-- Open Graph / Social Media -->
-    <meta property="og:title" content="BUMU Farmers Cooperative | Growing Rural Wealth in Mayuge">
-    <meta property="og:description" content="Join Bunya Farmers Multipurpose Cooperative Society (BUMU) for affordable savings, seasonal farm loans, and certified agro-inputs in Mayuge District.">
+    <meta property="og:title" content="BUMU Farmers Cooperative | Growing Prosperity in Mayuge, Together">
+    <meta property="og:description" content="Empowering farmers in Mayuge to build prosperous futures through affordable savings, seasonal credit, and certified agro-inputs.">
     <meta property="og:image" content="https://i.postimg.cc/JnVwn9ry/IMG-20261210-WA0007.jpg">
     <meta property="og:type" content="website">
 
@@ -22,7 +22,7 @@
       "@type": "FinancialService",
       "name": "Bunya Farmers Multipurpose Cooperative Society Limited (BUMU)",
       "alternateName": "Bumu Farmers Cooperative",
-      "description": "Community-owned farmer cooperative in Mayuge District providing savings, agricultural loans, and farm inputs.",
+      "description": "Farmer-owned cooperative in Mayuge District empowering communities from planting to harvest with savings, agricultural loans, and farm inputs.",
       "telephone": "+256701006788",
       "address": {
         "@type": "PostalAddress",
@@ -142,7 +142,6 @@
             font-weight: 600;
         }
 
-        /* Desktop Nav */
         .desktop-nav {
             display: flex;
             gap: 20px;
@@ -181,7 +180,6 @@
         .btn-gold { background: var(--accent-gold); color: #111; }
         .btn-gold:hover { background: #c98a00; }
 
-        /* Hamburger Button */
         .menu-toggle {
             display: none;
             width: 42px;
@@ -196,7 +194,7 @@
             justify-content: center;
         }
 
-        /* 3. MOBILE BUMU CONTEXTUAL DRAWER MENU */
+        /* 3. MOBILE BUMU CONTEXTUAL DRAWER */
         .menu-backdrop {
             display: none;
             position: fixed;
@@ -296,7 +294,7 @@
         }
         .drawer-footer strong { color: var(--accent-gold); display: block; margin-bottom: 4px; }
 
-        /* 4. CLEAN HERO SECTION (Bugadde Light Style) */
+        /* 4. CLEAN HERO SECTION */
         .hero {
             background: linear-gradient(180deg, var(--cream-bg) 0%, #F3EFE6 100%);
             padding: 55px 5% 65px;
@@ -338,7 +336,7 @@
             font-size: 1.1rem;
             color: var(--text-light);
             margin-bottom: 26px;
-            max-width: 580px;
+            max-width: 590px;
         }
         .hero-checklist {
             display: grid;
@@ -378,10 +376,7 @@
             font-size: 1.02rem;
         }
 
-        /* Hero Photo Card */
-        .hero-visual {
-            position: relative;
-        }
+        .hero-visual { position: relative; }
         .hero-photo-card {
             background: var(--white);
             padding: 12px;
@@ -481,7 +476,7 @@
         }
         .section-desc {
             color: var(--text-light);
-            max-width: 660px;
+            max-width: 680px;
             margin-bottom: 36px;
         }
 
@@ -763,24 +758,34 @@
             margin-top: 14px;
         }
 
-        /* 11. MEMBER VOICES */
+        /* 11. MEMBER VOICES (2 CARDS) */
+        .voices-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 28px;
+        }
         .voice-card {
-            max-width: 760px;
-            margin: 25px auto 0;
-            background: var(--bg-light);
+            background: var(--white);
             padding: 28px;
             border-radius: 12px;
             border-left: 5px solid var(--primary-green);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
         .voice-stars {
             color: var(--accent-gold);
             font-weight: 800;
-            margin-bottom: 10px;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
         }
         .voice-quote {
-            font-size: 1.08rem;
+            font-size: 1.03rem;
             font-style: italic;
-            margin-bottom: 18px;
+            color: var(--text-dark);
+            margin-bottom: 20px;
         }
         .voice-author {
             display: flex;
@@ -788,15 +793,26 @@
             gap: 12px;
         }
         .avatar {
-            width: 44px;
-            height: 44px;
+            width: 46px;
+            height: 46px;
             border-radius: 50%;
             background: var(--primary-green);
-            color: var(--white);
+            color: var(--accent-gold);
             display: flex;
             align-items: center;
             justify-content: center;
             font-weight: 800;
+            font-size: 0.95rem;
+            flex-shrink: 0;
+        }
+        .voice-author strong {
+            display: block;
+            color: var(--primary-dark);
+            font-size: 0.98rem;
+        }
+        .voice-author span {
+            font-size: 0.83rem;
+            color: var(--text-light);
         }
 
         /* 12. NEWS / UPDATES */
@@ -853,7 +869,7 @@
             color: var(--primary-dark);
             margin-bottom: 6px;
         }
-        .bottom-cta p { color: var(--text-light); max-width: 620px; }
+        .bottom-cta p { color: var(--text-light); max-width: 640px; }
 
         /* 14. FOOTER */
         footer {
@@ -930,6 +946,9 @@
             }
             .cards-grid {
                 grid-template-columns: repeat(2, 1fr);
+            }
+            .voices-grid {
+                grid-template-columns: 1fr;
             }
             .footer-grid {
                 grid-template-columns: 1fr 1fr;
@@ -1027,7 +1046,7 @@
                 <a href="#products">Savings & Loans</a>
                 <a href="#why-us">Why BUMU</a>
                 <a href="#calculator">Loan Calculator</a>
-                <a href="#updates">Updates</a>
+                <a href="#voices">Member Stories</a>
                 <a href="#contact">Contact</a>
             </nav>
 
@@ -1058,35 +1077,35 @@
         <nav class="drawer-links">
             <a href="#about" onclick="closeMenu()">
                 About BUMU
-                <span>Who we are, vision & mission in Mayuge</span>
+                <span>A farmer-owned institution building prosperity in Mayuge</span>
             </a>
             <a href="#field-story" onclick="closeMenu()">
-                Our Field Impact
-                <span>Fertilizer distribution, cocoa & farmer harvests</span>
+                Inside Our Cooperative
+                <span>From planting to harvest—real inputs, real transformation</span>
             </a>
             <a href="#products" onclick="closeMenu()">
                 Savings Accounts
-                <span>Flexible, fixed-term & membership savings</span>
+                <span>Karibu everyday savings, fixed harvest & commitment savings</span>
             </a>
             <a href="#products" onclick="closeMenu()">
-                Agricultural Loans
-                <span>Crop, cocoa, agro-input, livestock & business credit</span>
+                Agricultural & Enterprise Loans
+                <span>Shamba crop, cocoa, NPK fertilizer, livestock & business credit</span>
             </a>
             <a href="#why-us" onclick="closeMenu()">
                 Why Choose BUMU
-                <span>Transparent, farmer-owned financial partner</span>
+                <span>Tier-one governance, member control & fair rates</span>
             </a>
             <a href="#calculator" onclick="closeMenu()">
                 Loan Calculator
-                <span>Estimate your monthly repayment in UGX</span>
+                <span>Plan your monthly repayment from planting to harvest</span>
             </a>
-            <a href="#updates" onclick="closeMenu()">
-                News & Field Updates
-                <span>Community activities & cooperative milestones</span>
+            <a href="#voices" onclick="closeMenu()">
+                Member Stories
+                <span>Hear from Bashir K. (Bukakooli) & Menya S. (Mayuge TC)</span>
             </a>
             <a href="#contact" onclick="closeMenu()">
                 Contact & Visit Us
-                <span>Bunya, Mayuge District · 0701006788</span>
+                <span>Bunya, Mayuge District · Official Helpline 0701006788</span>
             </a>
         </nav>
 
@@ -1101,20 +1120,20 @@
         <div class="hero-grid">
             <div>
                 <div class="hero-pill">
-                    <span>🛡️</span> Trusted Community Cooperative in Mayuge
+                    <span>🛡️</span> Trusted Community Cooperative · Mayuge District
                 </div>
                 <h1>
-                    Growing Rural Wealth,
-                    <span class="highlight">Harvest by Harvest.</span>
+                    Empowering Farmers in Mayuge,
+                    <span class="highlight">Building Prosperous Futures.</span>
                 </h1>
                 <p class="hero-lead">
-                    Join Bunya Farmers Multipurpose Cooperative Society (BUMU) for accessible savings, seasonal farm credit, and certified agro-inputs designed to lift household incomes across Mayuge District.
+                    Karibu Bumu Farmers Cooperative (Bunya Farmers Multipurpose Cooperative Society). From planting season to bumper harvest, we walk with local farmers through affordable credit, certified farm inputs, and financial discipline.
                 </p>
 
                 <ul class="hero-checklist">
                     <li><span class="check-icon">✓</span> Registered Farmer-Owned Cooperative Society</li>
-                    <li><span class="check-icon">✓</span> Rooted in Bunya, Serving Greater Mayuge District</li>
-                    <li><span class="check-icon">✓</span> Member-Controlled & Transparently Governed</li>
+                    <li><span class="check-icon">✓</span> Serving Bunya, Bukakooli, Mayuge TC & Greater Mayuge</li>
+                    <li><span class="check-icon">✓</span> 100% Member-Controlled, Transparent & Community-Driven</li>
                 </ul>
 
                 <div class="hero-buttons">
@@ -1126,7 +1145,7 @@
             <div class="hero-visual">
                 <div class="hero-photo-card">
                     <img src="https://i.postimg.cc/JnVwn9ry/IMG-20261210-WA0007.jpg" 
-                         alt="BUMU Farmers Cooperative team and partners in Bunya, Mayuge" 
+                         alt="BUMU Farmers Cooperative leadership and partners in Bunya, Mayuge" 
                          referrerpolicy="no-referrer">
                     <div class="hero-photo-caption">
                         <strong>Bunya Farmers Cooperative (BUMU)</strong>
@@ -1140,27 +1159,27 @@
     <!-- 5. STATS STRIP -->
     <section class="stats-section">
         <div class="stats-wrap">
-            <div class="stats-motto">"Growing Together, Thriving Together"</div>
+            <div class="stats-motto">"Growing Prosperity in Mayuge, Together"</div>
             <div class="stats-grid">
                 <div class="stat-card">
                     <h3>500+</h3>
-                    <strong>Farmer Members</strong>
-                    <span>Smallholders, groups & rural enterprises</span>
+                    <strong>Active Farmer Members</strong>
+                    <span>Individuals, farmer groups & rural enterprises</span>
                 </div>
                 <div class="stat-card">
                     <h3>120+</h3>
                     <strong>Seasonal Loans & Input Packs</strong>
-                    <span>Supporting cocoa, crops & livestock</span>
+                    <span>Financing cocoa, annual crops & livestock</span>
+                </div>
+                <div class="stat-card">
+                    <h3>3+</h3>
+                    <strong>Community Outreach Zones</strong>
+                    <span>Bunya, Bukakooli & Mayuge Town Council</span>
                 </div>
                 <div class="stat-card">
                     <h3>100%</h3>
-                    <strong>Community Owned</strong>
-                    <span>Controlled by members for members</span>
-                </div>
-                <div class="stat-card">
-                    <h3>Mayuge</h3>
-                    <strong>Local Grassroots Reach</strong>
-                    <span>Bunya & surrounding farming villages</span>
+                    <strong>Member-Owned & Audited</strong>
+                    <span>Every shilling works for local farmers</span>
                 </div>
             </div>
         </div>
@@ -1171,22 +1190,22 @@
         <div class="about-grid">
             <div>
                 <div class="section-label">About BUMU Farmers Cooperative</div>
-                <h2 class="section-title">Built by Farmers, for Farmers in Mayuge District</h2>
+                <h2 class="section-title">A Farmer-Led Financial & Enterprise Institution</h2>
                 <p style="color:var(--text-light); margin-bottom:14px;">
-                    Bunya Farmers Multipurpose Co-operative Society Limited (BUMU) was formed by local farmers to solve two everyday challenges: limited access to affordable credit and costly farm inputs.
+                    Bunya Farmers Multipurpose Co-operative Society Limited (BUMU) was founded by community members in Mayuge who saw the need for accessible, affordable financial services and genuine farm inputs for rural households.
                 </p>
                 <p style="color:var(--text-light);">
-                    Through member savings, tailored seasonal loans, bulk fertilizer distribution, and practical farmer training, BUMU helps rural households build resilient livelihoods.
+                    By combining community values with disciplined financial management, we help smallholder farmers move from subsistence farming to thriving rural enterprises—supporting food security and economic growth across Eastern Uganda.
                 </p>
 
                 <div class="vm-stack">
                     <div class="vm-box">
                         <h4>Our Vision</h4>
-                        <p>To be a thriving, member-owned cooperative transforming rural households in Mayuge District into prosperous, self-reliant farming communities.</p>
+                        <p>To be Mayuge's most trusted, member-owned cooperative—building prosperous farmers, thriving enterprises, and food-secure communities.</p>
                     </div>
                     <div class="vm-box">
                         <h4>Our Mission</h4>
-                        <p>To deliver timely, affordable financial services and quality agricultural inputs that boost farm productivity and household income.</p>
+                        <p>To deliver timely agricultural credit, quality farm inputs, and savings services that increase household incomes from planting to harvest.</p>
                     </div>
                 </div>
 
@@ -1208,12 +1227,12 @@
                 <img src="https://i.postimg.cc/DZkVZtvX/IMG-20261201-WA0004.jpg" 
                      alt="BUMU Farmers Cooperative distributing NPK fertilizer to a farmer in Mayuge" 
                      referrerpolicy="no-referrer">
-                <div class="field-tag">Certified NPK Fertilizer & Input Distribution</div>
+                <div class="field-tag">Certified NPK Fertilizer & Farm Input Distribution</div>
             </div>
             <div class="field-text">
                 <div class="section-label" style="color:var(--accent-gold);">Inside Our Cooperative</div>
-                <h2>Real Inputs. Stronger Harvests. Lasting Change.</h2>
-                <p>Every season, BUMU works directly with member farmers to unlock quality seeds, fertilizer, and working capital at the right planting moment—so families earn more from every acre.</p>
+                <h2>Real Inputs. Real Harvests. Lasting Transformation.</h2>
+                <p>When a farmer in Bukakooli or Mayuge TC receives certified NPK fertilizer and seasonal credit on time, the whole household changes. Children stay in school, land produces more, and rural wealth stays right here in Mayuge.</p>
                 <a href="#products" class="btn btn-gold">Discover Our Loan & Input Products</a>
             </div>
         </div>
@@ -1223,32 +1242,32 @@
     <section id="products" class="section products-section">
         <div style="max-width:1250px; margin:0 auto;">
             <div class="section-label">Our Products</div>
-            <h2 class="section-title">Practical Savings & Credit for Rural Households</h2>
-            <p class="section-desc">Clear, farmer-friendly products designed around the agricultural calendar in Mayuge District.</p>
+            <h2 class="section-title">Financial Solutions from Planting to Harvest</h2>
+            <p class="section-desc">Tailored savings and credit products built around the agricultural calendar of Mayuge District.</p>
 
             <!-- Savings -->
             <div class="product-block">
                 <div class="product-block-head">
-                    <h3>Savings Accounts</h3>
+                    <h3>Savings Products</h3>
                     <a href="#contact">Inquire at Bunya Office →</a>
                 </div>
                 <div class="cards-grid">
                     <div class="product-card">
-                        <span class="rate-badge">Easy Withdrawals</span>
-                        <h4>Flexible Daily Savings</h4>
-                        <p>Save small amounts regularly from farm sales and business income with convenient access during working days.</p>
+                        <span class="rate-badge">Karibu Everyday Savings</span>
+                        <h4>Flexible Daily / Voluntary Savings</h4>
+                        <p>Save small amounts regularly from farm sales and business income with convenient access during working days. Perfect for everyday household planning.</p>
                         <a href="#contact" class="product-link">Learn more →</a>
                     </div>
                     <div class="product-card">
-                        <span class="rate-badge gold">Earn Interest</span>
-                        <h4>Fixed-Term Harvest Savings</h4>
-                        <p>Lock in savings for 3 to 12 months and earn competitive interest to plan for school fees or farm expansion.</p>
+                        <span class="rate-badge gold">Earn Attractive Interest</span>
+                        <h4>Fixed Harvest Savings</h4>
+                        <p>Lock in savings for 3 to 12 months and earn attractive interest to plan for school fees, land expansion, or buying farm equipment.</p>
                         <a href="#contact" class="product-link">Learn more →</a>
                     </div>
                     <div class="product-card">
-                        <span class="rate-badge">Credit Readiness</span>
-                        <h4>Membership Commitment Savings</h4>
-                        <p>Build your savings history steadily to qualify for larger seasonal agricultural and business loans.</p>
+                        <span class="rate-badge">Build Credit Capacity</span>
+                        <h4>Shamba Growth Commitment Savings</h4>
+                        <p>Compulsory member savings that build your savings discipline and unlock larger seasonal agricultural and enterprise loans.</p>
                         <a href="#contact" class="product-link">Learn more →</a>
                     </div>
                 </div>
@@ -1257,44 +1276,44 @@
             <!-- Loans -->
             <div class="product-block">
                 <div class="product-block-head">
-                    <h3>Agricultural & Enterprise Loans</h3>
+                    <h3>Loan Products</h3>
                     <a href="#calculator">Estimate Repayment →</a>
                 </div>
                 <div class="cards-grid">
                     <div class="product-card">
                         <span class="rate-badge">2.5% per month</span>
-                        <h4>Seasonal Crop Production Loan</h4>
-                        <p>Financing for land preparation, planting, weeding, and harvesting of maize, beans, and annual crops.</p>
+                        <h4>Shamba Annual Crops Loan</h4>
+                        <p>Support for annual crop farming including land preparation, certified seeds, weeding, and harvesting of maize, beans, and food crops.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                     <div class="product-card">
                         <span class="rate-badge gold">3% per month</span>
                         <h4>Cocoa & Perennial Tree Crop Loan</h4>
-                        <p>Tailored credit for cocoa and coffee farmers for pruning, pest control, drying, and harvest handling.</p>
+                        <p>Specialized financing for cocoa and coffee farmers in Mayuge from planting and pruning through to harvesting and drying.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                     <div class="product-card">
                         <span class="rate-badge">2.5% per month</span>
-                        <h4>Fertilizer & Agro-Input Credit</h4>
-                        <p>Access certified NPK fertilizers, improved seeds, and crop protection packages on credit for your garden.</p>
+                        <h4>Agro-Inputs & NPK Fertilizer Loan</h4>
+                        <p>Access certified NPK fertilizers, improved seeds, and crop protection supplies on credit at bulk cooperative rates to boost your yield.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                     <div class="product-card">
                         <span class="rate-badge">2.5% per month</span>
-                        <h4>Livestock & Animal Rearing Loan</h4>
-                        <p>Finance goats, cattle, pigs, and poultry rearing to create steady household income streams.</p>
+                        <h4>Animal Husbandry & Livestock Loan</h4>
+                        <p>Financing to purchase goats, cattle, pigs, and poultry for rearing, fattening, and dairy purposes to diversify household income.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                     <div class="product-card">
                         <span class="rate-badge">2.5% per month</span>
-                        <h4>Rural Business & Trading Loan</h4>
-                        <p>Working capital for village shops, produce buying, value addition, and agro-dealership expansion.</p>
+                        <h4>Farmer Enterprise / Commercial Loan</h4>
+                        <p>Grow your rural business with affordable working capital for produce buying, village shops, and value-addition enterprises.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                     <div class="product-card">
-                        <span class="rate-badge gold">Fast Appraisal</span>
-                        <h4>Household & School-Fees Support</h4>
-                        <p>Short-term micro-credit to help members cover urgent family needs between harvests.</p>
+                        <span class="rate-badge gold">10% per month</span>
+                        <h4>Agro-Marketing & Produce Storage Loan</h4>
+                        <p>Short-term trade financing for agricultural produce dealers and stockists with storage capacity to capture better market prices.</p>
                         <a href="#calculator" class="product-link">Calculate loan →</a>
                     </div>
                 </div>
@@ -1305,41 +1324,41 @@
     <!-- 9. WHY CHOOSE BUMU -->
     <section id="why-us" class="section">
         <div class="section-label">Why Choose BUMU</div>
-        <h2 class="section-title">A Cooperative You Can Trust & Grow With</h2>
-        <p class="section-desc">We pair local accountability with disciplined financial management so every member benefits.</p>
+        <h2 class="section-title">Your Trusted Partner from Planting to Harvest</h2>
+        <p class="section-desc">We combine local community values with professional financial management so every member achieves lasting prosperity.</p>
 
         <div class="why-grid">
             <div class="why-card">
                 <h4>Registered & Accountable</h4>
-                <p>Operated transparently under Ugandan cooperative laws with open member reporting.</p>
+                <p>Operated transparently under Ugandan cooperative regulations with open member reporting and audited records.</p>
             </div>
             <div class="why-card">
-                <h4>Farmer-Owned Control</h4>
-                <p>Led by elected local farmers who understand cocoa, crop, and livestock seasons in Mayuge.</p>
+                <h4>Member-Owned & Controlled</h4>
+                <p>Led by elected local farmers who understand cocoa, annual crops, and livestock seasons in Mayuge.</p>
             </div>
             <div class="why-card">
                 <h4>Fair Monthly Rates</h4>
-                <p>Affordable interest starting from 2.5% per month on reducing balance or flat options.</p>
+                <p>Affordable interest starting from 2.5% per month on reducing balance or flat repayment options.</p>
             </div>
             <div class="why-card">
-                <h4>Timely Disbursement</h4>
-                <p>Fast application review so inputs and funds reach farmers before planting windows close.</p>
+                <h4>Timely Loan Appraisal</h4>
+                <p>Fast review and disbursement aligned with planting windows so farmers never miss the season.</p>
             </div>
             <div class="why-card">
-                <h4>Bulk Farm Inputs</h4>
-                <p>Group purchasing power lowers the cost of certified fertilizer and seeds for members.</p>
+                <h4>Bulk Agro-Inputs</h4>
+                <p>Group purchasing power lowers the cost of certified NPK fertilizer and seeds for every member.</p>
             </div>
             <div class="why-card">
-                <h4>Financial Literacy</h4>
-                <p>Regular member coaching on farm budgeting, record-keeping, and savings discipline.</p>
+                <h4>Financial Literacy & Training</h4>
+                <p>Practical coaching on farm budgeting, record-keeping, and savings discipline to build stronger households.</p>
             </div>
             <div class="why-card">
                 <h4>Social Welfare Support</h4>
-                <p>Member welfare consideration during bereavement, illness, and emergency needs.</p>
+                <p>Member welfare consideration and social support during bereavement, illness, and family emergencies.</p>
             </div>
             <div class="why-card">
-                <h4>Local Mayuge Roots</h4>
-                <p>Directly accessible in Bunya, reducing travel costs for rural members.</p>
+                <h4>Rooted in Mayuge</h4>
+                <p>Directly accessible in Bunya, serving Bukakooli, Mayuge TC, and surrounding farming villages.</p>
             </div>
         </div>
     </section>
@@ -1348,8 +1367,8 @@
     <section id="calculator" class="calc-section">
         <div class="calc-wrap">
             <div class="section-label" style="color:var(--accent-gold);">Loan Planner</div>
-            <h2 class="section-title" style="color:#fff; margin-bottom:6px;">Estimate Your Monthly Loan Repayment</h2>
-            <p style="color:#d1e7da;">Select an amount, term, and interest method to plan your farming or business budget.</p>
+            <h2 class="section-title" style="color:#fff; margin-bottom:6px;">Plan Your Shamba or Enterprise Loan</h2>
+            <p style="color:#d1e7da;">Enter your loan details below to instantly estimate your monthly repayment in UGX.</p>
 
             <div class="calc-grid">
                 <div>
@@ -1425,22 +1444,47 @@
         </div>
     </section>
 
-    <!-- 11. MEMBER VOICES -->
-    <section class="section" style="background:var(--bg-light); max-width:100%;">
-        <div style="max-width:1200px; margin:0 auto; text-align:center;">
-            <div class="section-label">Member Voices</div>
-            <h2 class="section-title">Trusted by Farming Families in Mayuge</h2>
+    <!-- 11. MEMBER VOICES (BASHIR K. & MENYA S.) -->
+    <section id="voices" class="section" style="background:var(--bg-light); max-width:100%;">
+        <div style="max-width:1200px; margin:0 auto;">
+            <div style="text-align:center;">
+                <div class="section-label">Member Stories</div>
+                <h2 class="section-title">Real Impact. Real People. Real Farmers.</h2>
+                <p style="color:var(--text-light); max-width:640px; margin:0 auto;">Hear directly from members whose harvests, businesses, and families are thriving through BUMU.</p>
+            </div>
 
-            <div class="voice-card" style="text-align:left;">
-                <div class="voice-stars">★★★★★ 5.0 · Verified Cooperative Member</div>
-                <p class="voice-quote">
-                    "Before joining BUMU, buying fertilizer at full retail price was very hard. Through the cooperative input support and seasonal loan, my cocoa and food crops improved and I paid my children's school fees on time."
-                </p>
-                <div class="voice-author">
-                    <div class="avatar">BM</div>
+            <div class="voices-grid">
+                <!-- Bashir K. from Bukakooli -->
+                <div class="voice-card">
                     <div>
-                        <strong>BUMU Farmer Member</strong>
-                        <span style="font-size:0.85rem; color:var(--text-light);">Bunya · Mayuge District</span>
+                        <div class="voice-stars">★★★★★ 5.0 · Verified Cooperative Member</div>
+                        <p class="voice-quote">
+                            "With the fertilizer and seasonal crop loan I received from BUMU, my yield increased significantly this season in Bukakooli. I can now pay school fees for my children without struggling. BUMU truly grows with us."
+                        </p>
+                    </div>
+                    <div class="voice-author">
+                        <div class="avatar">BK</div>
+                        <div>
+                            <strong>Bashir K.</strong>
+                            <span>Farmer & Cooperative Member · Bukakooli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menya S. from Mayuge TC -->
+                <div class="voice-card">
+                    <div>
+                        <div class="voice-stars">★★★★★ 5.0 · Verified Cooperative Member</div>
+                        <p class="voice-quote">
+                            "Saving with BUMU has helped me plan my farming and small enterprise in Mayuge Town Council. The team is transparent, approachable, and quick to support members when the season begins."
+                        </p>
+                    </div>
+                    <div class="voice-author">
+                        <div class="avatar">MS</div>
+                        <div>
+                            <strong>Menya S.</strong>
+                            <span>Farm Enterprise Member · Mayuge TC</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1451,17 +1495,17 @@
     <section id="updates" class="section">
         <div class="section-label">Latest Updates</div>
         <h2 class="section-title">News From Our Farms & Community</h2>
-        <p class="section-desc">Highlights of input distribution, crop support, and cooperative partnerships in Mayuge.</p>
+        <p class="section-desc">Milestones in input distribution, cocoa productivity, and community partnerships across Mayuge.</p>
 
         <div class="cards-grid">
             <article class="news-card">
                 <img src="https://i.postimg.cc/DZkVZtvX/IMG-20261201-WA0004.jpg" 
-                     alt="NPK fertilizer bags handed over to a BUMU member" 
+                     alt="NPK fertilizer bags handed over to a BUMU member in Mayuge" 
                      referrerpolicy="no-referrer">
                 <div class="news-body">
                     <div class="news-meta">Field Update · Agro-Inputs</div>
                     <h4>BUMU Delivers Certified NPK Fertilizer to Member Farmers</h4>
-                    <p>Members received quality fertilizer bags to boost soil fertility and seasonal crop yields across Bunya.</p>
+                    <p>Members received certified fertilizer bags at cooperative rates to boost soil fertility and crop yields in Bukakooli and Bunya.</p>
                     <a href="#contact" class="product-link">Inquire About Inputs →</a>
                 </div>
             </article>
@@ -1472,20 +1516,20 @@
                      referrerpolicy="no-referrer">
                 <div class="news-body">
                     <div class="news-meta">Cocoa & Perennials · Mayuge</div>
-                    <h4>Supporting Cocoa Growers for Higher Pod Quality & Income</h4>
-                    <p>BUMU promotes good agricultural practices and seasonal financing for cocoa orchards in Mayuge.</p>
+                    <h4>Empowering Cocoa Growers for Higher Harvest Incomes</h4>
+                    <p>Our specialized cocoa loan window helps farmers invest in pruning, pest control, and harvesting for stronger market returns.</p>
                     <a href="#products" class="product-link">View Crop Loans →</a>
                 </div>
             </article>
 
             <article class="news-card">
                 <img src="https://i.postimg.cc/C1Ty1Whd/IMG-20261204-WA0002.jpg" 
-                     alt="BUMU cooperative team and partners outside office" 
+                     alt="BUMU cooperative team and development partners outside Bunya office" 
                      referrerpolicy="no-referrer">
                 <div class="news-body">
-                    <div class="news-meta">Partnerships · Cooperative Growth</div>
-                    <h4>Strengthening Rural Finance & Farmer Capacity in Bunya</h4>
-                    <p>Leadership continues engaging partners to expand savings access and farm enterprise training.</p>
+                    <div class="news-meta">Partnerships · Community Growth</div>
+                    <h4>Strengthening Rural Financial Inclusion in Bunya & Mayuge</h4>
+                    <p>BUMU leadership continues working with partners to expand savings access, farm inputs, and farmer training across Eastern Uganda.</p>
                     <a href="#about" class="product-link">Read More →</a>
                 </div>
             </article>
@@ -1496,8 +1540,8 @@
     <section class="bottom-cta">
         <div class="bottom-cta-inner">
             <div>
-                <h2>Ready to Join BUMU or Apply for a Loan?</h2>
-                <p>Visit our Bunya office in Mayuge District or call <strong>0701006788</strong> to speak with our cooperative team today.</p>
+                <h2>Start Your Prosperity Journey With BUMU</h2>
+                <p>Join hundreds of farmers building brighter futures in Mayuge District. Learn how to open a savings account or apply for a loan—call <strong>0701006788</strong> or visit our Bunya office.</p>
             </div>
             <div style="display:flex; gap:12px; flex-wrap:wrap;">
                 <a href="tel:+256701006788" class="btn btn-primary">Call 0701006788</a>
@@ -1511,18 +1555,19 @@
         <div class="footer-grid">
             <div class="footer-col">
                 <h4>BUNYA FARMERS MULTIPURPOSE CO-OP SOCIETY LTD. (BUMU)</h4>
-                <p>A community-owned farmer cooperative in Mayuge District providing savings, seasonal agricultural credit, and certified farm inputs.</p>
+                <p>A farmer-owned cooperative in Mayuge District empowering local communities from planting to harvest with savings, seasonal agricultural credit, and certified farm inputs.</p>
                 <p><strong>📞 Official Contact: 0701006788</strong><br>📍 Bunya, Mayuge District, Uganda</p>
             </div>
 
             <div class="footer-col">
                 <h4>Products</h4>
                 <ul>
-                    <li><a href="#products">Flexible Savings</a></li>
+                    <li><a href="#products">Karibu Everyday Savings</a></li>
                     <li><a href="#products">Fixed Harvest Savings</a></li>
-                    <li><a href="#products">Crop & Cocoa Loans</a></li>
-                    <li><a href="#products">Fertilizer & Input Credit</a></li>
-                    <li><a href="#products">Livestock & Business Loans</a></li>
+                    <li><a href="#products">Shamba Annual Crops Loan</a></li>
+                    <li><a href="#products">Cocoa & Perennial Crop Loan</a></li>
+                    <li><a href="#products">Agro-Inputs & NPK Fertilizer Loan</a></li>
+                    <li><a href="#products">Livestock & Enterprise Loans</a></li>
                 </ul>
             </div>
 
@@ -1533,6 +1578,7 @@
                     <li><a href="#field-story">Our Field Impact</a></li>
                     <li><a href="#why-us">Why Choose Us</a></li>
                     <li><a href="#calculator">Loan Calculator</a></li>
+                    <li><a href="#voices">Member Stories</a></li>
                     <li><a href="#updates">News & Updates</a></li>
                 </ul>
             </div>
