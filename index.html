@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Bumu Farmers Cooperative (Bunya) | Mayuge District</title>
+    <meta name="description" content="Bumu Farmers Multipurpose Cooperative Society in Mayuge, Uganda. Empowering local farmers with agricultural loans, savings, and farm inputs. Join us or donate to support our mission.">
+    <meta name="keywords" content="SACCO in Mayuge, agricultural loans Uganda, Bumu Farmers Cooperative, Bunya multipurpose, donate to farmers Uganda, farming cooperative Mayuge">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Bumu Farmers Cooperative | Growing Prosperity in Mayuge">
+    <meta property="og:description" content="Empowering local farmers with agricultural loans, savings, and farm inputs.">
+    <meta property="og:image" content="[PASTE_LINK_1_HERE]"> <!-- Paste the link for the group photo here -->
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables & Reset */
+        :root {
+            --primary-green: #1B7A43;
+            --primary-dark: #11522c;
+            --accent-gold: #F2A900;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --bg-light: #F9F9F9;
+            --white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { color: var(--text-dark); line-height: 1.6; background-color: var(--white); }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+
+        /* --- TOP BAR --- */
+        .top-bar { background-color: var(--primary-dark); color: var(--white); font-size: 0.85rem; padding: 8px 5%; display: flex; justify-content: space-between; align-items: center; }
+        .top-bar-contact span { margin-right: 15px; }
+        .top-bar-umra { font-weight: 600; color: var(--accent-gold); }
+
+        /* --- NAVIGATION --- */
+        header { background-color: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; max-width: 1400px; margin: 0 auto; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary-green); display: flex; flex-direction: column; line-height: 1.2; }
+        .logo span { font-size: 0.9rem; color: var(--text-light); font-weight: 400; }
+        .nav-links { display: flex; gap: 25px; align-items: center; }
+        .nav-links a { font-weight: 600; color: var(--text-dark); transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-green); }
+        .nav-actions { display: flex; gap: 15px; }
+        .btn { padding: 10px 20px; border-radius: 5px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; border: none; }
+        .btn-outline { border: 2px solid var(--primary-green); color: var(--primary-green); background: transparent; }
+        .btn-outline:hover { background: var(--primary-green); color: var(--white); }
+        .btn-primary { background: var(--primary-green); color: var(--white); }
+        .btn-primary:hover { background: var(--primary-dark); }
+        .btn-accent { background: var(--accent-gold); color: var(--text-dark); }
+        .btn-accent:hover { background: #d99a00; }
+        .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+
+        /* --- HERO SECTION --- */
+        .hero { position: relative; height: 80vh; min-height: 600px; 
+                /* PASTE LINK 1 (The group photo with the white men) IN THE URL BELOW */
+                background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('[https://i.postimg.cc/DZkVZtvX/IMG-20261201-WA0004.jpg]') center/cover no-repeat;
+                display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); padding: 0 5%; }
+        .hero-content { max-width: 800px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; line-height: 1.1; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; font-weight: 300; }
+        .hero-buttons { display: flex; gap: 20px; justify-content: center; }
+
+        /* --- IMPACT STRIP --- */
+        .impact-strip { background-color: var(--primary-green); color: var(--white); padding: 30px 5%; display: flex; justify-content: space-around; text-align: center; flex-wrap: wrap; gap: 20px; }
+        .impact-item h3 { font-size: 2rem; color: var(--accent-gold); margin-bottom: 5px; }
+        .impact-item p { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* --- PRODUCTS GRID --- */
+        .section-padding { padding: 80px 5%; max-width: 1400px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.5rem; color: var(--text-dark); margin-bottom: 10px; }
+        .section-title p { color: var(--text-light); max-width: 600px; margin: 0 auto; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s; border-top: 4px solid var(--primary-green); }
+        .card:hover { transform: translateY(-10px); }
+        .card-img { height: 200px; width: 100%; }
+        .card-content { padding: 25px; }
+        .card-content h3 { font-size: 1.4rem; margin-bottom: 15px; color: var(--primary-green); }
+        .card-content p { color: var(--text-light); margin-bottom: 20px; font-size: 0.95rem; }
+        .card-link { color: var(--accent-gold); font-weight: 700; display: flex; align-items: center; gap: 5px; }
+
+        /* --- STORY SECTION --- */
+        .story-section { background-color: var(--bg-light); padding: 80px 5%; }
+        .story-container { display: flex; align-items: center; gap: 50px; max-width: 1200px; margin: 0 auto; }
+        .story-img { flex: 1; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .story-content { flex: 1; }
+        .story-content h2 { font-size: 2.5rem; margin-bottom: 20px; color: var(--primary-dark); }
+        .story-quote { font-size: 1.2rem; font-style: italic; border-left: 4px solid var(--accent-gold); padding-left: 20px; margin: 25px 0; color: var(--text-dark); }
+        .story-author { font-weight: 700; color: var(--primary-green); }
+
+        /* --- DONATION CTA --- */
+        .donate-section { background: linear-gradient(135deg, var(--primary-dark), var(--primary-green)); color: var(--white); text-align: center; padding: 80px 5%; }
+        .donate-section h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        .donate-section p { font-size: 1.1rem; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .donation-tiers { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
+        .tier-btn { background: rgba(255,255,255,0.1); border: 1px solid var(--white); color: var(--white); padding: 15px 25px; border-radius: 5px; cursor: pointer; transition: all 0.3s; text-align: left; }
+        .tier-btn:hover { background: var(--accent-gold); color: var(--text-dark); border-color: var(--accent-gold); }
+        .tier-btn strong { display: block; font-size: 1.2rem; margin-bottom: 5px; }
+
+        /* --- FOOTER --- */
+        footer { background-color: #1a1a1a; color: #ccc; padding: 60px 5% 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; max-width: 1200px; margin: 0 auto; }
+        .footer-col h4 { color: var(--white); margin-bottom: 20px; font-size: 1.2rem; }
+        .footer-col ul li { margin-bottom: 10px; }
+        .footer-col ul li a:hover { color: var(--accent-gold); }
+        .footer-bottom { text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.9rem; }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 900px) { .story-container { flex-direction: column; } .hero h1 { font-size: 2.5rem; } }
+        @media (max-width: 768px) {
+            .top-bar { flex-direction: column; text-align: center; gap: 5px; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: var(--white); flex-direction: column; padding: 20px; box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
+            .nav-links.active { display: flex; }
+            .menu-toggle { display: block; color: var(--primary-green); }
+            .nav-actions { display: none; } 
+            .hero-buttons { flex-direction: column; }
+            .impact-strip { flex-direction: column; gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-contact">
+            <span>📍 Mayuge District, Uganda</span>
+            <span>📞 +256701006788</span>
+        </div>
+        <div class="top-bar-umra">
+            UMRA Reg No: [Insert Number Here]
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                BUMU FARMERS
+                <span>Multipurpose Cooperative Society</span>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About Us</a>
+                <a href="#products">Products & Services</a>
+                <a href="#impact">Our Impact</a>
+                <a href="#donate" style="color: var(--accent-gold);">Donate</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn btn-outline">Member Login</button>
+                <button class="btn btn-primary">Join Now</button>
+            </div>
+            <div class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('active')">☰</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Growing Prosperity in Mayuge, Together.</h1>
+            <p>Bumu Farmers Cooperative empowers local farmers with access to credit, quality farm inputs, and financial literacy. Join our community or partner with us to transform lives.</p>
+            <div class="hero-buttons">
+                <a href="#donate" class="btn btn-accent">Donate to Our Mission</a>
+                <a href="#join" class="btn btn-outline" style="color: white; border-color: white;">Become a Member</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Strip -->
+    <section class="impact-strip">
+        <div class="impact-item"><h3>500+</h3><p>Active Members</p></div>
+        <div class="impact-item"><h3>3</h3><p>Operating Branches</p></div>
+        <div class="impact-item"><h3>120+</h3><p>Loans Disbursed</p></div>
+        <div class="impact-item"><h3>100%</h3><p>Farmer Focused</p></div>
+    </section>
+
+    <!-- Products & Services -->
+    <section id="products" class="section-padding">
+        <div class="section-title">
+            <h2>Our Products & Services</h2>
+            <p>Designed specifically for the needs of farmers in Bunya and the greater Mayuge district.</p>
+        </div>
+        <div class="grid-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <!-- PASTE LINK 2 (The Cocoa tree) IN THE SRC BELOW -->
+                <img src="[PASTE_LINK_2_HERE]" alt="Cocoa farm in Mayuge district" class="card-img">
+                <div class="card-content">
+                    <h3>Agricultural Loans</h3>
+                    <p>Low-interest financing for seeds, fertilizers, and equipment. Flexible repayment terms aligned with your harvest cycle.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <!-- PASTE LINK 3 (The Fertilizer handover) IN THE SRC BELOW -->
+                <img src="[PASTE_LINK_3_HERE]" alt="Bumu Farmers Cooperative distributing farm inputs" class="card-img">
+                <div class="card-content">
+                    <h3>Farm Inputs & Supplies</h3>
+                    <p>Access to certified seeds, quality fertilizers (NPK), and pesticides at bulk, subsidized rates for members.</p>
+                    <a href="#" class="card-link">View Supplies →</a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <!-- PASTE LINK 4 (The 5 men outside the office) IN THE SRC BELOW -->
+                <img src="[PASTE_LINK_4_HERE]" alt="Bumu Farmers Cooperative management team" class="card-img">
+                <div class="card-content">
+                    <h3>Savings & Group Accounts</h3>
+                    <p>Secure your harvest earnings. Join a village savings group or open an individual account to build your financial future.</p>
+                    <a href="#" class="card-link">Start Saving →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story / Impact Section -->
+    <section id="impact" class="story-section">
+        <div class="story-container">
+            <div class="story-img">
+                <!-- PASTE LINK 1 (The group photo) IN THE SRC BELOW -->
+                <img src="[PASTE_LINK_1_HERE]" alt="Bumu Farmers Cooperative members and partners">
+            </div>
+            <div class="story-content">
+                <h2>Real Impact. Real People.</h2>
+                <p>The Bunya Farmers Multipurpose Cooperative Society (BUMU) was founded to solve a critical problem: local farmers lacked access to affordable credit and quality inputs.</p>
+                <div class="story-quote">
+                    "With the fertilizer I received from Bumu, my yield increased significantly this season. I can now pay school fees for my children without struggling."
+                </div>
+                <p class="story-author">— Local Member, Mayuge District</p>
+                <p style="margin-top: 20px;">When you partner with Bumu Farmers, you aren't just giving a handout. You are investing in a sustainable ecosystem that supports food security and economic growth in Eastern Uganda.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation CTA Section -->
+    <section id="donate" class="donate-section">
+        <h2>Empower a Farmer Today</h2>
+        <p>Your donation provides direct support to our agricultural programs. Choose an impact level below to see exactly how your money helps.</p>
+        <div class="donation-tiers">
+            <button class="tier-btn"><strong>$25 / UGX 100k</strong>Provides a bag of certified seeds</button>
+            <button class="tier-btn"><strong>$50 / UGX 200k</strong>Supplies fertilizer for one acre</button>
+            <button class="tier-btn"><strong>$100 / UGX 400k</strong>Sponsors financial literacy training</button>
+        </div>
+        <button class="btn btn-accent" style="font-size: 1.2rem; padding: 15px 40px;">Donate Now via Mobile Money / Bank</button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Bumu Farmers Cooperative</h4>
+                <p style="font-size: 0.9rem; margin-top: 10px;">Bunya Farmers Multipurpose Cooperative Society Ltd.<br>Mayuge District, Uganda.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#">Audited Financial Reports (PDF)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>📍 Main Branch: Mayuge Town council</li>
+                    <li>📞 Phone: +256 701006788</li>
+                    <li>✉️ Email: info@bumufarmers.org</li>
+                    <li><a href="#" style="color: #25D366;">💬 Chat on WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bumu Farmers Cooperative. All rights reserved. | UMRA Registered.</p>
+        </div>
+    </footer>
+
+</body>
+  </html>
